@@ -13,13 +13,15 @@
 
 ---
 
-I architect digital experiences that don't just function — they transform. With a mathematician's precision and a psychologist's insight, I decode what makes teams thrive and users stay.
+My story started in the pit lane, not the code editor. In 2016, as a service intern at TVS Motor, I was elbow-deep in automotive electronics, learning that every machine, from a two-wheeler to a web app, runs on the same principle: small parts doing their job precisely so the whole thing can move.
 
-Five years deep in the trenches of team dynamics, brand development, and business growth. I speak fluent Django, REST APIs, and the universal language of scalable solutions. From automotive blueprints to interior spaces to digital interfaces — great design is great problem-solving, regardless of the canvas.
+In 2018, I traded engines for ideas. As a project consultant in Kakkanad, I learned to coordinate people, deadlines, and expectations, the quiet craft behind anything that gets finished. In 2019, I found my language at Talrop and started writing full-stack code that real people used. Then came Gedexo, where I stepped in as CTO and spent three and a half years building a web development, branding, and SEO agency serving clients across India and the Middle East. I learned there that a product nobody notices is a product that doesn't exist, so I built the software and the story around it, side by side.
 
-I listen more than I speak. I've been broken, rebuilt, and made better — not bitter. Books raised me. Observation shaped me. Silence taught me. I've studied human behavior not just in textbooks but in boardrooms, user sessions, and the quiet moments between clicks. The blend of consumer psychology and cutting-edge tech isn't just my toolkit; it's my superpower.
+Along the way, I took on a stint as a chief technology architect, designing APIs and systems that had to scale. Then I stepped into leadership, first as Director at Prospello Technologies, then as Dean of Academics at Prospello Institute of Advanced Studies, where I got to shape the next generation of builders. Today, I'm back as Director at Prospello Technologies, steering strategy, technology, and growth.
 
-> While others debate whether we're alone in the universe, I'm building the infrastructure for what comes next.
+Through all of it, I listen more than I speak. I'm quiet in meetings and loud in the commit log. Books raised me, observation shaped me, and silence taught me that the best products come from understanding people first and code second.
+
+From engines to APIs to boardrooms, the canvas keeps changing, but the work doesn't: find the problem, build the answer, and make people care.
 
 ---
 
