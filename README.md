@@ -1,11 +1,13 @@
 <div align="center">
 
-# Hi there, I'm PV 👋
+# Hi, I'm PV 👋
 
-### Full-Stack Developer · Digital Architect · Problem Solver
+### Director @ Intelinest · Full-Stack Developer · Digital Architect
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/pvanfas?style=social)](https://twitter.com/pvanfas)
+*Quiet in meetings. Loud in the commit log.*
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pvanfas-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/pvanfas)
+[![Twitter Follow](https://img.shields.io/twitter/follow/pvanfas?style=social)](https://twitter.com/pvanfas)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-12395807-FE7A16?style=flat&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/12395807)
 [![Medium](https://img.shields.io/badge/Medium-@pvanfas-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@pvanfas)
 
@@ -13,15 +15,41 @@
 
 ---
 
-My story started in the pit lane, not the code editor. In 2016, as a service intern at TVS Motor, I was elbow-deep in automotive electronics, learning that every machine, from a two-wheeler to a web app, runs on the same principle: small parts doing their job precisely so the whole thing can move.
+## 🏁 The Long Way Around
 
-In 2018, I traded engines for ideas. As a project consultant in Kakkanad, I learned to coordinate people, deadlines, and expectations, the quiet craft behind anything that gets finished. In 2019, I found my language at Talrop and started writing full-stack code that real people used. Then came Gedexo, where I stepped in as CTO and spent three and a half years building a web development, branding, and SEO agency serving clients across India and the Middle East. I learned there that a product nobody notices is a product that doesn't exist, so I built the software and the story around it, side by side.
+**Chapter 1: The Pit Lane.** Every story has a smell. Mine is hot metal and engine oil. In 2016, as a service intern at TVS Motor, I learned that every machine, from a two-wheeler to a web app, runs on the same principle: small parts doing their jobs precisely so the whole thing can move.
 
-Along the way, I took on a stint as a chief technology architect, designing APIs and systems that had to scale. Then I stepped into leadership, first as Director at Prospello Technologies, then as Dean of Academics at Prospello Institute of Advanced Studies, where I got to shape the next generation of builders. Today, I'm back as Director at Prospello Technologies, steering strategy, technology, and growth.
+**Chapter 2: The Quiet Craft.** In 2018, I left the garage for Kakkanad and became a project consultant. People, deadlines, and expectations break more projects than bad code ever will. I learned to hold them together without anyone noticing.
 
-Through all of it, I listen more than I speak. I'm quiet in meetings and loud in the commit log. Books raised me, observation shaped me, and silence taught me that the best products come from understanding people first and code second.
+**Chapter 3: Finding My Language.** In 2019, at Talrop, I wrote my first full-stack code that real people used, and felt the same click as in the pit lane: something I built, working, in someone else's hands.
 
-From engines to APIs to boardrooms, the canvas keeps changing, but the work doesn't: find the problem, build the answer, and make people care.
+**Chapter 4: The Agency Years.** As CTO of Gedexo, I spent three and a half years building a web development, branding, and SEO agency serving clients across India and the Middle East. The lesson that landed: a product nobody notices is a product that doesn't exist.
+
+**Chapter 5: Scale, and Students.** I designed APIs and systems built to hold under growth, then moved into leadership as Director at Prospello Technologies and Dean of Academics at Prospello Institute of Advanced Studies, shaping the people who build products.
+
+**Chapter 6: Today.** I direct **Intelinest**, where brand and engineering finally sit at the same table.
+
+---
+
+## 🚀 What I'm Building
+
+### Intelinest
+A systems engineering and technology consultancy. Most businesses I meet have one of two problems: a great product nobody notices, or a great-looking brand held together by fragile software. Intelinest fixes both. We build the identity, the website, the web app, and the backend that keeps it all breathing, using Django, REST APIs, Next.js, and Shopify. We also take on real-world systems like clinic, learning, and order-and-inventory platforms, then stabilize, optimize, and scale them.
+
+---
+
+## 🤝 Reach Out If You...
+
+| You are... | You need... |
+|---|---|
+| 🎨 A brand without a face | An identity kit, from logo to visiting cards |
+| 🚪 A business without a front door | A fast, SEO-ready website or Shopify store |
+| 💡 An idea without an architect | A custom web app, dashboard, or ERP, designed before it's coded |
+| 🔧 Running on an inherited codebase | Rescue, optimization, or migration |
+| 📉 Sitting on a site that underperforms | Smarter optimization and SEO |
+| 🌱 A founder with a rough sketch | A straight-talking technical partner |
+
+**Got a problem worth solving? Let's write the next chapter together.**
 
 ---
 
@@ -38,10 +66,12 @@ From engines to APIs to boardrooms, the canvas keeps changing, but the work does
 **Frameworks & Libraries**
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat&logo=django&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-191970?style=flat&logo=Electron&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white)
 
@@ -62,7 +92,7 @@ From engines to APIs to boardrooms, the canvas keeps changing, but the work does
 **Design & Tooling**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat&logo=adobe-illustrator&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat&logo=adobe-illustrator&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobe-photoshop&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
@@ -82,11 +112,11 @@ From engines to APIs to boardrooms, the canvas keeps changing, but the work does
 
 <div align="center">
 
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/pvanfas)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pvanfas)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/pvanfas)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/12395807)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/pvanfas)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pvanfas)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/pvanfas)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@pvanfas)
 
 </div>
